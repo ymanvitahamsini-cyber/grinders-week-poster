@@ -7,44 +7,35 @@
 .poster {
     width: 600px;
     min-height: 800px;
-    padding: 45px;
+    padding: 0 45px 45px;
     text-align: center;
-    background: linear-gradient(145deg, #101e30, #07111f);
-    border: 2px solid #27e07a;
+    background: #fff8eb;
+    border: 2px solid #5b3426;
     border-radius: 18px;
-   box-shadow:
-    0 0 20px rgba(39, 224, 122, 0.25),
-    0 0 60px rgba(39, 224, 122, 0.12),
-    inset 0 0 30px rgba(39, 224, 122, 0.03);
+    box-shadow: 0 14px 40px rgba(91, 52, 38, 0.15);
+    overflow: hidden;
+}
+.poster-header {
+    background: linear-gradient(
+        125deg,
+        #402319,
+        #5b3426,
+        #704633
+    );
+    color: #fff8eb;
+    margin: 0 -45px;
+    padding: 45px 20px 40px;
+    border-radius: 15px 15px 0 0;
 }
 
 .poster-header h1 {
-    color: #27e07a;
-    font-size: 48px;
-    letter-spacing: 3px;
-    margin-bottom: 12px;
+    color: #fff8eb;
 }
 
 .poster-header p {
-    color: #a8b8c9;
-    letter-spacing: 3px;
-    font-size: 13px;
+    color: #f4c978;
 }
 
-.poster-content {
-    margin-top: 100px;
-}
-
-.poster-content h2 {
-    color: #27e07a;
-    font-size: 27px;
-    margin: 25px 0;
-}
-
-.poster-content p {
-    color: #c4d0dc;
-    font-size: 17px;
-}
 
 .highlight {
     margin: 55px auto;
