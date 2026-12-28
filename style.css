@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.poster {
+    width: 600px;
+    min-height: 800px;
+    padding: 45px;
+    text-align: center;
+    background: linear-gradient(145deg, #101e30, #07111f);
+    border: 2px solid #27e07a;
+    border-radius: 18px;
+   box-shadow:
+    0 0 20px rgba(39, 224, 122, 0.25),
+    0 0 60px rgba(39, 224, 122, 0.12),
+    inset 0 0 30px rgba(39, 224, 122, 0.03);
+}
+
+.poster-header h1 {
+    color: #27e07a;
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.poster-header p {
+    color: #a8b8c9;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.poster-content {
+    margin-top: 100px;
+}
+
+.poster-content h2 {
+    color: #27e07a;
+    font-size: 27px;
+    margin: 25px 0;
+}
+
+.poster-content p {
+    color: #c4d0dc;
+    font-size: 17px;
+}
+
+.highlight {
+    margin: 55px auto;
+    padding: 30px;
+    border-top: 1px solid #27e07a;
+    border-bottom: 1px solid #27e07a;
+}
+
+.highlight h3 {
+    font-size: 65px;
+    color: #27e07a;
+}
+
+.highlight p {
+    margin-top: 10px;
+    letter-spacing: 3px;
+}
+
+footer {
+    margin-top: 100px;
+    color: #27e07a;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+.green-line {
+    width: 100px;
+    height: 4px;
+    background: #27e07a;
+    margin: 25px auto 0;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #27e07a;
+}
+.daily-goal {
+    margin: 35px auto;
+    padding: 20px;
+    border: 1px solid rgba(39, 224, 122, 0.5);
+    border-radius: 12px;
+    background: rgba(39, 224, 122, 0.05);
+    width: 75%;
+}
+
+.daily-goal h3 {
+    font-size: 38px;
+    color: #27e07a;
+    margin-bottom: 8px;
+}
+
+.daily-goal p {
+    color: #a8b8c9;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+.quote {
+    color: #c4d0dc;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.footer-text {
+    color: #27e07a;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+@media (max-width: 650px) {
+    .poster {
+        width: 95%;
+        min-height: auto;
+        padding: 25px 15px;
+    }
+
+    .poster-header h1 {
+        animation: titleGlow 2s ease-in-out infinite alternate;
+        font-size: 32px;
+    }
+
+    .poster-content {
+        margin-top: 60px;
+    }
+
+    .poster-content h2 {
+        font-size: 21px;
+    }
+
+    .highlight h3 {
+        font-size: 48px;
+    }
+
+    .daily-goal {
+        width: 90%;
+    }
+
+    footer {
+        margin-top: 60px;
+    }
+}@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 5px rgba(39, 224, 122, 0.3);
+    }
+
+    to {
+        text-shadow: 0 0 20px rgba(39, 224, 122, 0.8);
+    }
+}
+.highlight h4 {
+    color: #27e07a;
+    font-size: 22px;
+    margin-top: 18px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px rgba(39, 224, 122, 0.5);
+}
+#newYearBtn {
+    display: block;
+    margin: 20px auto;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #27e07a, #12a957);
+    color: #07111f;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(39, 224, 122, 0.4);
+    transition: 0.3s;
+}
+
+#newYearBtn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 30px rgba(39, 224, 122, 0.8);
+}
+#newYearOverlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, #142b36, #050b16 75%);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.celebration-content {
+    padding: 30px;
+    animation: celebrationPop 1s ease;
+}
+
+.celebration-content h1 {
+    color: #27e07a;
+    font-size: 55px;
+    text-shadow: 0 0 25px #27e07a;
+    margin-bottom: 25px;
+}
+
+.celebration-content p {
+    color: white;
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+#closeNewYear {
+    padding: 14px 28px;
+    background: #27e07a;
+    color: #07111f;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@keyframes celebrationPop {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+#downloadBtn {
+    margin: 20px auto 0;
+    padding: 15px 30px;
+    background: #27e07a;
+    color: #07111f;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#fireworksCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.celebration-content {
+    position: relative;
+    z-index: 2;
+}
+body {
+    background-color: #080f1c;
+    background-image:
+        linear-gradient(rgba(39, 224, 122, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(39, 224, 122, 0.045) 1px, transparent 1px),
+        radial-gradient(circle at 50% 50%, rgba(39, 224, 122, 0.12), transparent 65%);
+    background-size: 40px 40px, 40px 40px, cover;
+    background-attachment: fixed;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.poster {
+    flex-shrink: 0;
+    margin: 20px auto;
+}
+
+#downloadBtn,
+#newYearBtn {
+    align-self: center;
+}
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    bottom: -20px;
+    width: 5px;
+    height: 5px;
+    background: #27e07a;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #27e07a;
+    animation: floatParticle linear infinite;
+}
+
+.poster,
+#downloadBtn,
+#newYearBtn {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes floatParticle {
+    from {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
