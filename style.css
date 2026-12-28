@@ -1,9 +1,11 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* MAIN POSTER */
 .poster {
     width: 600px;
     min-height: 800px;
@@ -14,7 +16,13 @@
     border-radius: 18px;
     box-shadow: 0 14px 40px rgba(91, 52, 38, 0.15);
     overflow: hidden;
+    flex-shrink: 0;
+    margin: 20px auto;
+    position: relative;
+    z-index: 1;
 }
+
+/* POSTER HEADER */
 .poster-header {
     background: linear-gradient(
         125deg,
@@ -30,36 +38,18 @@
 
 .poster-header h1 {
     color: #fff8eb;
+    font-size: 48px;
+    letter-spacing: 3px;
+    animation: titleGlow 2s ease-in-out infinite alternate;
 }
 
 .poster-header p {
     color: #f4c978;
+    margin-top: 8px;
+    font-size: 16px;
 }
 
-
-.highlight {
-    margin: 55px auto;
-    padding: 30px;
-    border-top: 1px solid #27e07a;
-    border-bottom: 1px solid #27e07a;
-}
-
-.highlight h3 {
-    font-size: 65px;
-    color: #27e07a;
-}
-
-.highlight p {
-    margin-top: 10px;
-    letter-spacing: 3px;
-}
-
-footer {
-    margin-top: 100px;
-    color: #27e07a;
-    font-size: 14px;
-    letter-spacing: 3px;
-}
+/* GOLD HEADER LINE */
 .green-line {
     width: 110px;
     height: 4px;
@@ -67,28 +57,84 @@ footer {
     margin: 28px auto 0;
     border-radius: 10px;
 }
+
+/* POSTER CONTENT */
+.poster-content {
+    margin-top: 0;
+}
+
+.poster-content h2 {
+    color: #5b3426;
+    font-size: 25px;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+.poster-content p {
+    color: #8d7b6d;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* WEEKLY GOAL */
+.highlight {
+    margin: 55px auto;
+    padding: 30px 15px;
+    border-top: 1px solid #e8aa42;
+    border-bottom: 1px solid #e8aa42;
+}
+
+.highlight h3 {
+    font-size: 65px;
+    color: #5b3426;
+    margin: 10px 0;
+}
+
+.highlight p {
+    color: #8d7b6d;
+    margin-top: 10px;
+    letter-spacing: 3px;
+}
+
+.highlight h4 {
+    color: #e8aa42;
+    font-size: 25px;
+    margin-top: 18px;
+    letter-spacing: 3px;
+}
+
+/* DAILY GOAL */
 .daily-goal {
     margin: 35px auto;
     padding: 20px;
-    border: 1px solid rgba(39, 224, 122, 0.5);
+    border: 1px solid #e8aa42;
     border-radius: 12px;
-    background: rgba(39, 224, 122, 0.05);
+    background: #fffdf7;
     width: 75%;
 }
 
 .daily-goal h3 {
     font-size: 38px;
-    color: #27e07a;
+    color: #5b3426;
     margin-bottom: 8px;
 }
 
 .daily-goal p {
-    color: #a8b8c9;
+    color: #8d7b6d;
     font-size: 13px;
     letter-spacing: 2px;
 }
+
+/* POSTER FOOTER */
+footer {
+    margin-top: 100px;
+    color: #5b3426;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
 .quote {
-    color: #c4d0dc;
+    color: #8d7b6d;
     font-size: 15px;
     font-style: italic;
     line-height: 1.6;
@@ -96,29 +142,54 @@ footer {
 }
 
 .footer-text {
-    color: #27e07a;
+    color: #e8aa42;
     font-size: 13px;
     letter-spacing: 2px;
     font-weight: bold;
 }
+
+/* POSTER TITLE ANIMATION */
+@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 5px rgba(244, 201, 120, 0.3);
+    }
+
+    to {
+        text-shadow: 0 0 20px rgba(244, 201, 120, 0.8);
+    }
+}
+
+/* RESPONSIVE DESIGN */
 @media (max-width: 650px) {
     .poster {
         width: 95%;
         min-height: auto;
-        padding: 25px 15px;
+        padding: 0 15px 35px;
+    }
+
+    .poster-header {
+        margin: 0 -15px;
+        padding: 35px 12px;
     }
 
     .poster-header h1 {
-        animation: titleGlow 2s ease-in-out infinite alternate;
         font-size: 32px;
     }
 
+    .poster-header p {
+        font-size: 12px;
+    }
+
     .poster-content {
-        margin-top: 60px;
+        margin-top: 0;
     }
 
     .poster-content h2 {
         font-size: 21px;
+    }
+
+    .highlight {
+        margin: 40px auto;
     }
 
     .highlight h3 {
@@ -132,22 +203,9 @@ footer {
     footer {
         margin-top: 60px;
     }
-}@keyframes titleGlow {
-    from {
-        text-shadow: 0 0 5px rgba(39, 224, 122, 0.3);
-    }
+}
 
-    to {
-        text-shadow: 0 0 20px rgba(39, 224, 122, 0.8);
-    }
-}
-.highlight h4 {
-    color: #27e07a;
-    font-size: 22px;
-    margin-top: 18px;
-    letter-spacing: 3px;
-    text-shadow: 0 0 10px rgba(39, 224, 122, 0.5);
-}
+/* NEW YEAR BUTTON - ORIGINAL STYLE */
 #newYearBtn {
     display: block;
     margin: 20px auto;
@@ -161,12 +219,16 @@ footer {
     cursor: pointer;
     box-shadow: 0 0 20px rgba(39, 224, 122, 0.4);
     transition: 0.3s;
+    position: relative;
+    z-index: 1;
 }
 
 #newYearBtn:hover {
     transform: scale(1.06);
     box-shadow: 0 0 30px rgba(39, 224, 122, 0.8);
 }
+
+/* NEW YEAR CELEBRATION */
 #newYearOverlay {
     display: none;
     position: fixed;
@@ -183,6 +245,8 @@ footer {
 .celebration-content {
     padding: 30px;
     animation: celebrationPop 1s ease;
+    position: relative;
+    z-index: 2;
 }
 
 .celebration-content h1 {
@@ -213,12 +277,16 @@ footer {
         transform: scale(0.5);
         opacity: 0;
     }
+
     to {
         transform: scale(1);
         opacity: 1;
     }
 }
+
+/* DOWNLOAD BUTTON */
 #downloadBtn {
+    display: block;
     margin: 20px auto 0;
     padding: 15px 30px;
     background: #27e07a;
@@ -228,7 +296,11 @@ footer {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+    position: relative;
+    z-index: 1;
 }
+
+/* FIREWORKS */
 #fireworksCanvas {
     position: absolute;
     inset: 0;
@@ -238,10 +310,7 @@ footer {
     z-index: 1;
 }
 
-.celebration-content {
-    position: relative;
-    z-index: 2;
-}
+/* PAGE BACKGROUND - PRESERVED */
 body {
     background-color: #080f1c;
     background-image:
@@ -250,22 +319,13 @@ body {
         radial-gradient(circle at 50% 50%, rgba(39, 224, 122, 0.12), transparent 65%);
     background-size: 40px 40px, 40px 40px, cover;
     background-attachment: fixed;
-}
-body {
+
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.poster {
-    flex-shrink: 0;
-    margin: 20px auto;
-}
-
-#downloadBtn,
-#newYearBtn {
-    align-self: center;
-}
+/* FLOATING PARTICLES */
 #particles {
     position: fixed;
     inset: 0;
@@ -283,13 +343,6 @@ body {
     border-radius: 50%;
     box-shadow: 0 0 12px #27e07a;
     animation: floatParticle linear infinite;
-}
-
-.poster,
-#downloadBtn,
-#newYearBtn {
-    position: relative;
-    z-index: 1;
 }
 
 @keyframes floatParticle {
