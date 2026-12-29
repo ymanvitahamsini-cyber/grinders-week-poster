@@ -205,7 +205,7 @@ footer {
     }
 }
 
-/* NEW YEAR BUTTON - ORIGINAL STYLE */
+/* NEW YEAR BUTTON */
 #newYearBtn {
     display: block;
     margin: 20px auto;
@@ -310,7 +310,7 @@ footer {
     z-index: 1;
 }
 
-/* PAGE BACKGROUND - PRESERVED */
+/* PAGE BACKGROUND */
 body {
     background-color: #080f1c;
     background-image:
@@ -319,13 +319,12 @@ body {
         radial-gradient(circle at 50% 50%, rgba(39, 224, 122, 0.12), transparent 65%);
     background-size: 40px 40px, 40px 40px, cover;
     background-attachment: fixed;
-
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-/* FLOATING PARTICLES */
+/* FLOATING GOLD PARTICLES */
 #particles {
     position: fixed;
     inset: 0;
@@ -339,9 +338,9 @@ body {
     bottom: -20px;
     width: 5px;
     height: 5px;
-    background: #27e07a;
+    background: #e8aa42;
     border-radius: 50%;
-    box-shadow: 0 0 12px #27e07a;
+    box-shadow: 0 0 12px #e8aa42;
     animation: floatParticle linear infinite;
 }
 
