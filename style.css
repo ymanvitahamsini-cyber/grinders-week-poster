@@ -205,27 +205,41 @@ footer {
     }
 }
 
-/* NEW YEAR BUTTON */
-#newYearBtn {
-    display: block;
-    margin: 20px auto;
+/* CHOCOLATE AND GOLD BUTTONS */
+#newYearBtn,
+#downloadBtn,
+#closeNewYear {
     padding: 15px 30px;
-    background: linear-gradient(135deg, #27e07a, #12a957);
-    color: #07111f;
-    border: none;
+    background: linear-gradient(135deg, #5b3426, #402319);
+    color: #fff8eb;
+    border: 2px solid #e8aa42;
     border-radius: 30px;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    box-shadow: 0 0 20px rgba(39, 224, 122, 0.4);
-    transition: 0.3s;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 18px rgba(91, 52, 38, 0.25);
+}
+
+#newYearBtn,
+#downloadBtn {
+    display: block;
+    margin: 20px auto;
     position: relative;
     z-index: 1;
 }
 
-#newYearBtn:hover {
-    transform: scale(1.06);
-    box-shadow: 0 0 30px rgba(39, 224, 122, 0.8);
+#newYearBtn:hover,
+#downloadBtn:hover,
+#closeNewYear:hover {
+    background: linear-gradient(135deg, #e8aa42, #f4c978);
+    color: #402319;
+    transform: scale(1.05);
+    box-shadow: 0 6px 22px rgba(232, 170, 66, 0.4);
+}
+
+#closeNewYear {
+    padding: 14px 28px;
 }
 
 /* NEW YEAR CELEBRATION */
@@ -262,16 +276,6 @@ footer {
     margin-bottom: 35px;
 }
 
-#closeNewYear {
-    padding: 14px 28px;
-    background: #27e07a;
-    color: #07111f;
-    border: none;
-    border-radius: 25px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
 @keyframes celebrationPop {
     from {
         transform: scale(0.5);
@@ -282,22 +286,6 @@ footer {
         transform: scale(1);
         opacity: 1;
     }
-}
-
-/* DOWNLOAD BUTTON */
-#downloadBtn {
-    display: block;
-    margin: 20px auto 0;
-    padding: 15px 30px;
-    background: #27e07a;
-    color: #07111f;
-    border: none;
-    border-radius: 30px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    position: relative;
-    z-index: 1;
 }
 
 /* FIREWORKS */
